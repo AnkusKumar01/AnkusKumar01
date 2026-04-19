@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋, I'm Ankus Kumar
 
-<!--
-**AnkusKumar01/AnkusKumar01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student  
+💻 Aspiring Software Developer  
+🌱 Learning Web Development  
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- HTML, CSS
+- Python
+- C Programming
+- JavaScript (Basic)
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- 🔗 Portfolio Website: https://ankuskumar01.github.io/portfolio-website/
+
+## 📫 Contact
+- Email: rajankus01@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ankus-gupta-808211333
